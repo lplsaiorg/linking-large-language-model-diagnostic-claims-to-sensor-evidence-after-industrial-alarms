@@ -1,8 +1,8 @@
 [English](README.md) | **简体中文**
 
-# 工业报警后诊断：将诊断判断与传感器证据逐项关联
+# 将大语言模型的工业报警后诊断结论与传感器证据关联
 
-本仓库是论文 **Linking Diagnostic Claims to Sensor Evidence after Industrial Alarms** 的可执行参考实现。
+本仓库是论文 **Linking large language model diagnostic claims to sensor evidence after industrial alarms** 的可执行参考实现。
 
 它解决的不是异常检测问题，而是报警发生之后的诊断交接问题：
 
@@ -25,9 +25,7 @@
 
 ## 当前稿件
 
-[最新稿件材料包](docs/manuscript/current/README.md)包含面向 **Applied Sciences**
-准备的大幅修订主文、补充材料和 SHA-256 校验清单。作者确认该论文尚未实际向期刊投稿，
-此前 README 中的投稿状态标注有误，现已更正。
+上述论文正在准备投稿。[归档稿件材料包](docs/manuscript/current/README.md)保存此前版本的主文、补充材料和 SHA-256 校验清单。
 
 [9月28日材料包](docs/manuscript/submit0928/README.md)作为历史开发快照保留，
 其中的进度标注不代表当前稿件状态。11月17日稿件与11月10日稿件的数值对照确认：
@@ -477,7 +475,7 @@ python -m pytest
 
 ```bibtex
 @unpublished{zhang2026auditable,
-  title  = {Linking Diagnostic Claims to Sensor Evidence after Industrial Alarms},
+  title  = {Linking large language model diagnostic claims to sensor evidence after industrial alarms},
   author = {Zhang, Wu and Lei, Tianwu and Xiao, Luo and Yang, Yong},
   note   = {Unsubmitted manuscript},
   year   = {2026}

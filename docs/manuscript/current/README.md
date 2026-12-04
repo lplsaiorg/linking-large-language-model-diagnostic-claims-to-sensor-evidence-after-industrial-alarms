@@ -1,4 +1,6 @@
-# Linking Diagnostic Claims to Sensor Evidence after Industrial Alarms
+# Archived manuscript package
+
+This package preserves an earlier revision of the manuscript. The [repository README](../../../README.md#current-manuscript) identifies the current draft.
 
 [Manuscript](manuscript.docx) · [Supplementary materials](supplementary.docx) · [SHA-256 checksums](manifest.json)
 

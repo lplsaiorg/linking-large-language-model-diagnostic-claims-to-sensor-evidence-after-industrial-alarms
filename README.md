@@ -1,10 +1,10 @@
 **English** | [简体中文](README_CN.md)
 
-# Linking Diagnostic Claims to Sensor Evidence after Industrial Alarms
+# Linking large language model diagnostic claims to sensor evidence after industrial alarms
 
 This repository is the executable reference implementation for the manuscript:
 
-> **Linking Diagnostic Claims to Sensor Evidence after Industrial Alarms**
+> **Linking large language model diagnostic claims to sensor evidence after industrial alarms**
 >
 > Wu Zhang, Tianwu Lei, Luo Xiao, and Yong Yang
 
@@ -31,10 +31,7 @@ root cause and must not be connected directly to industrial control actions.
 
 ## Current manuscript
 
-The [current manuscript package](docs/manuscript/current/README.md) contains the
-substantially revised manuscript prepared for **Applied Sciences**, its supplementary
-materials, and SHA-256 checksums. The authors confirm that the manuscript has not been
-submitted to a journal. The previous README submission label was incorrect.
+The manuscript named above is being prepared for submission. The [archived manuscript package](docs/manuscript/current/README.md) contains an earlier revision, its supplementary materials, and SHA-256 checksums.
 
 The [September 28 package](docs/manuscript/submit0928/README.md) is a superseded
 development snapshot; its progress label does not describe the current manuscript.
@@ -507,7 +504,7 @@ The runner does not fabricate or substitute those materials. Consequently:
 
 ```bibtex
 @unpublished{zhang2026auditable,
-  title  = {Linking Diagnostic Claims to Sensor Evidence after Industrial Alarms},
+  title  = {Linking large language model diagnostic claims to sensor evidence after industrial alarms},
   author = {Zhang, Wu and Lei, Tianwu and Xiao, Luo and Yang, Yong},
   note   = {Unsubmitted manuscript},
   year   = {2026}
